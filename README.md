@@ -18,6 +18,16 @@ Aplicación web para encontrar, contratar y calificar trabajadores de oficios pr
 | Marca y sistema de diseño | Tokens CSS, Figtree, Lucide, assets SVG propios | [`docs/marca.md`](docs/marca.md) · en la app: `/marca` |
 | Despliegue | Vercel (front y API) + Neon (PostgreSQL) | — |
 
+## Uso de inteligencia artificial
+Este proyecto se desarrolló **con asistencia de Claude** (Anthropic), usado a través de Claude Code. Lo decimos abiertamente:
+- **Qué hizo la IA:** propuso y escribió buena parte del código del back-end y del front-end, las pruebas automáticas, las
+  auditorías (accesibilidad, rendimiento, seguridad) y el borrador del manual de marca, siempre a pedido del equipo.
+- **Qué hizo el equipo:** definió el problema y los requisitos (Act. 2), tomó las decisiones de producto y de marca (por ejemplo,
+  el camello como personaje y la ubicación como idea central), revisó y probó cada cambio y es responsable del resultado.
+- Cada cambio que sube a producción se revisa con las pruebas (`uv run pytest`) y en la app desplegada.
+
+Referencia (APA 7): Anthropic. (2026). *Claude* (versión Opus) [Modelo de lenguaje grande]. https://claude.ai
+
 ## Correr el back-end en local
 Requiere [uv](https://docs.astral.sh/uv/).
 
